@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "306388693544",
+    "project_id": "binbin-tqlzze",
+    "storage_bucket": "binbin-tqlzze.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306388693544:android:bfad4daf230507e5977b1d",
+        "android_client_info": {
+          "package_name": "com.mycompany.speechtotext"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWoS8CJ9Hqlas1GnAO0XpRQfPKXAzbq2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
